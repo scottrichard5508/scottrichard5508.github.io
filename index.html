@@ -1,0 +1,1701 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>17. c跳转窗口在线观看_在线直播互动社区_精彩秀场</title>
+    <meta name="description" content="17. c跳转窗口在线观看作为国内知名视频直播互动平台，汇聚海量才艺主播与高清流畅直播内容，覆盖歌舞、脱口秀、户外、游戏等品类。用户可进入直播间参与弹幕互动、赠送虚拟礼物、关注喜爱主播。AI推荐引擎带来个性化内容分发。诚邀您立即体验17. c跳转窗口在线观看沉浸式在线社交娱乐魅力！">
+    <meta name="keywords" content="17. c跳转窗口在线观看,17. c跳转窗口在线观看直播,视频直播,在线互动,才艺主播,真人秀,娱乐社区,弹幕互动">
+    <style>
+        /* ===== 全局重置与CSS变量 ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --primary: #FF6A00;
+            --primary-light: #FF9A5C;
+            --primary-dark: #E54E1B;
+            --accent: #8B5CF6;
+            --bg-dark: #0B0E14;
+            --bg-section: #11151F;
+            --bg-card: rgba(255, 255, 255, 0.04);
+            --border-card: rgba(255, 255, 255, 0.08);
+            --text-main: #EDEFF4;
+            --text-body: #A0A6B2;
+            --text-light: #6E7480;
+            --radius-lg: 24px;
+            --radius-pill: 70px;
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.4);
+            --transition: all 0.3s ease;
+            --font-body: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            font-family: var(--font-body);
+            background: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.8;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* ===== 置顶导航栏 ===== */
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(11, 14, 20, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            height: 64px;
+        }
+        .nav-inner {
+            max-width: 1200px;
+            height: 64px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 10px;
+        }
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+            stroke: #fff;
+            fill: none;
+            stroke-width: 2.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        .nav-menu a {
+            font-size: 14px;
+            color: var(--text-body);
+            transition: color 0.3s;
+            position: relative;
+        }
+        .nav-menu a:hover {
+            color: var(--text-main);
+        }
+        .nav-menu a::after {
+            content: "";
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        .nav-cta {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff !important;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 106, 0, 0.4);
+        }
+        .nav-cta::after {
+            display: none;
+        }
+        /* ===== 滚动进度条 ===== */
+        .scroll-progress {
+            position: fixed;
+            top: 64px;
+            left: 0;
+            height: 3px;
+            width: 0;
+            z-index: 999;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            transition: width 0.1s linear;
+        }
+        /* ===== 粒子背景 ===== */
+        #particle-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.35;
+        }
+        .site-main {
+            position: relative;
+            z-index: 1;
+        }
+        /* ===== Banner首屏 ===== */
+        .banner {
+            min-height: 600px;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #0B0E14 0%, #141A2B 40%, #1A1533 100%);
+            position: relative;
+            overflow: hidden;
+            padding-top: 64px;
+        }
+        .banner::before {
+            content: "";
+            position: absolute;
+            width: 480px;
+            height: 480px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 106, 0, 0.35) 0%, transparent 70%);
+            top: -100px;
+            right: 10%;
+            animation: pulse 8s ease-in-out infinite;
+        }
+        .banner::after {
+            content: "";
+            position: absolute;
+            width: 360px;
+            height: 360px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.25) 0%, transparent 70%);
+            bottom: -80px;
+            left: 5%;
+            animation: pulse 6s ease-in-out infinite reverse;
+        }
+        @keyframes pulse {
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.8;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.6;
+            }
+        }
+        .banner .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 2;
+            width: 100%;
+        }
+        .banner-left {
+            flex: 1;
+            min-width: 320px;
+            padding: 40px 0;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--primary-dark);
+            font-size: 14px;
+            font-weight: 600;
+            padding: 8px 18px;
+            border-radius: 40px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+            gap: 8px;
+        }
+        .banner-tag .arrow {
+            display: inline-block;
+            transition: transform 0.3s;
+        }
+        .banner-tag:hover .arrow {
+            transform: translateX(4px);
+        }
+        .banner h1 {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--text-main);
+            margin-bottom: 16px;
+            letter-spacing: 1px;
+        }
+        .banner h1 .highlight {
+            color: var(--primary);
+        }
+        .banner-desc {
+            color: #A9B0BE;
+            font-size: 16px;
+            max-width: 520px;
+            margin-bottom: 24px;
+            line-height: 1.8;
+        }
+        .banner-tags {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 32px;
+        }
+        .banner-tags span {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            color: var(--text-body);
+            backdrop-filter: blur(6px);
+        }
+        .banner-btns {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+            padding: 14px 32px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 15px;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(255, 106, 0, 0.4);
+        }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-main);
+            padding: 14px 32px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            transition: background 0.3s, transform 0.3s;
+        }
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.16);
+            transform: translateY(-3px);
+        }
+        /* Banner右侧窗口 */
+        .banner-right {
+            flex: 1;
+            min-width: 320px;
+            max-width: 560px;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+        .pc-window {
+            width: 100%;
+            background: rgba(18, 22, 32, 0.9);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+        .pc-window-titlebar {
+            display: flex;
+            align-items: center;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.03);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            gap: 8px;
+        }
+        .pc-window-titlebar .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        .pc-window-titlebar .dot-red {
+            background: #FF5F57;
+        }
+        .pc-window-titlebar .dot-yellow {
+            background: #FFBD2E;
+        }
+        .pc-window-titlebar .dot-green {
+            background: #28C840;
+        }
+        .pc-window-titlebar .window-title {
+            flex: 1;
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-light);
+            letter-spacing: 1px;
+        }
+        .pc-window-body {
+            display: flex;
+            padding: 16px;
+            gap: 16px;
+            min-height: 220px;
+            align-items: center;
+        }
+        .win-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            min-width: 70px;
+        }
+        .win-left .app-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: #fff;
+            font-weight: 700;
+        }
+        .win-left .app-name {
+            font-size: 12px;
+            color: var(--text-main);
+            font-weight: 600;
+        }
+        .win-left .app-status {
+            font-size: 10px;
+            color: #4ADE80;
+            background: rgba(74, 222, 128, 0.15);
+            padding: 2px 8px;
+            border-radius: 12px;
+        }
+        .win-center {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .win-center svg {
+            width: 110px;
+            height: 110px;
+        }
+        .win-right {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            min-width: 80px;
+        }
+        .win-right .data-item {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 10px;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        .win-right .data-item .num {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-light);
+        }
+        .win-right .data-item .label {
+            font-size: 11px;
+            color: var(--text-light);
+        }
+        /* ===== 核心优势 ===== */
+        .section-padding {
+            padding: 80px 0;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .section-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--text-main);
+        }
+        .section-header p {
+            color: var(--text-light);
+            font-size: 15px;
+            margin-top: 10px;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .advantage-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-pill);
+            padding: 32px 28px;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            text-align: center;
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-card);
+            border-color: var(--primary-light);
+        }
+        .advantage-card .adv-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+        }
+        .advantage-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+        .advantage-card p {
+            font-size: 15px;
+            color: var(--text-body);
+            line-height: 1.8;
+        }
+        /* ===== 精选视频 ===== */
+        .video-section {
+            background: var(--bg-section);
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .video-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            backdrop-filter: blur(12px);
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-card);
+            border-color: var(--primary-light);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 160px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-thumbnail .category-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            backdrop-filter: blur(4px);
+        }
+        .play-btn {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: rgba(255, 106, 0, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 20px rgba(255, 106, 0, 0.4);
+        }
+        .play-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(255, 106, 0, 0.6);
+        }
+        .play-btn svg {
+            width: 18px;
+            height: 18px;
+            fill: #fff;
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            font-size: 11px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            backdrop-filter: blur(4px);
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-main);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-body);
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            padding: 3px 12px;
+            border-radius: 16px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-body);
+            padding: 3px 12px;
+            border-radius: 16px;
+            font-size: 12px;
+        }
+        /* ===== 相关资讯 ===== */
+        .news-section {
+            background: var(--bg-dark);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 240px;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            backdrop-filter: blur(12px);
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-card);
+            border-color: var(--primary-light);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary-light);
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        .news-title {
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.4;
+            color: var(--text-main);
+            margin-bottom: 10px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 50px;
+        }
+        .news-excerpt {
+            font-size: 14px;
+            color: var(--text-body);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .news-link {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--text-light);
+            transition: color 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .news-link:hover {
+            color: var(--primary);
+        }
+        /* ===== FAQ ===== */
+        .faq-section {
+            background: var(--bg-section);
+        }
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+        .faq-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-card);
+            border-color: var(--primary-light);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 20px 24px;
+            cursor: pointer;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary-light);
+            background: transparent;
+            border: none;
+            width: 100%;
+            text-align: left;
+            transition: background 0.3s;
+        }
+        .faq-question i {
+            font-size: 20px;
+            color: var(--primary);
+            width: 24px;
+            text-align: center;
+        }
+        .faq-question .faq-toggle-icon {
+            margin-left: auto;
+            font-size: 20px;
+            transition: transform 0.3s;
+            color: var(--text-light);
+        }
+        .faq-card.active .faq-toggle-icon {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            padding: 0 24px;
+        }
+        .faq-card.active .faq-answer {
+            max-height: 800px;
+            padding-bottom: 24px;
+        }
+        .faq-answer ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .faq-answer li {
+            position: relative;
+            padding: 8px 0 8px 28px;
+            font-size: 15px;
+            color: var(--text-body);
+            line-height: 1.8;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+        }
+        .faq-answer li:last-child {
+            border-bottom: none;
+        }
+        .faq-answer li::before {
+            content: "▸";
+            position: absolute;
+            left: 4px;
+            color: var(--primary);
+            font-size: 16px;
+        }
+        /* ===== 评论模块 ===== */
+        .comment-section {
+            background: var(--bg-dark);
+        }
+        .comment-wrapper {
+            display: flex;
+            gap: 24px;
+            align-items: stretch;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .comment-form-card {
+            flex: 0 0 360px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            backdrop-filter: blur(12px);
+            align-self: flex-start;
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 14px 16px;
+            color: var(--text-main);
+            font-size: 15px;
+            margin-bottom: 16px;
+            transition: border-color 0.3s;
+            font-family: var(--font-body);
+            resize: vertical;
+        }
+        .comment-form-card input::placeholder,
+        .comment-form-card textarea::placeholder {
+            color: var(--text-light);
+        }
+        .comment-form-card textarea {
+            min-height: 120px;
+            line-height: 1.7;
+        }
+        .comment-submit {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .comment-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 106, 0, 0.4);
+        }
+        .comment-list-card {
+            flex: 1;
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            max-height: 600px;
+            overflow-y: auto;
+            backdrop-filter: blur(12px);
+        }
+        .comment-item {
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+        }
+        .comment-item:last-child {
+            border-bottom: none;
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #fff;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .comment-user {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        .comment-time {
+            margin-left: auto;
+            font-size: 12px;
+            color: var(--text-light);
+        }
+        .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 12px;
+            padding: 2px 10px;
+            border-radius: 14px;
+            background: rgba(255, 106, 0, 0.15);
+            color: var(--primary-light);
+            margin-bottom: 8px;
+        }
+        .comment-text {
+            font-size: 15px;
+            color: var(--text-body);
+            line-height: 1.8;
+            margin-bottom: 8px;
+        }
+        .comment-actions {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+        .comment-actions span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        .comment-actions span:hover {
+            color: var(--primary);
+        }
+        .load-more-tip {
+            text-align: center;
+            padding: 20px 0 0;
+            color: var(--text-light);
+            font-size: 13px;
+            cursor: pointer;
+        }
+        .load-more-tip .arrow-down {
+            display: inline-block;
+            animation: bounceDown 1.5s infinite;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(6px);
+            }
+        }
+        /* ===== 页脚 ===== */
+        .site-footer {
+            background: #080A0F;
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+        }
+        .site-footer p {
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        .site-footer .separator {
+            width: 40px;
+            height: 2px;
+            background: var(--primary);
+            margin: 20px auto;
+            opacity: 0.6;
+        }
+        /* ===== 响应式适配 ===== */
+        @media (max-width: 992px) {
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-wrapper {
+                flex-direction: column;
+            }
+            .comment-form-card {
+                flex: 1 1 auto;
+            }
+            .banner {
+                height: auto;
+                padding: 100px 0 60px;
+            }
+            .banner .container {
+                flex-direction: column;
+            }
+            .banner-left,
+            .banner-right {
+                max-width: 100%;
+                flex: 1 1 auto;
+            }
+            .banner h1 {
+                font-size: 36px;
+            }
+        }
+        @media (max-width: 640px) {
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .banner h1 {
+                font-size: 30px;
+            }
+            .nav-menu {
+                gap: 16px;
+                font-size: 13px;
+            }
+            .nav-menu .nav-cta {
+                padding: 6px 14px;
+            }
+            .section-padding {
+                padding: 56px 0;
+            }
+            .section-header h2 {
+                font-size: 28px;
+            }
+            .pc-window-body {
+                flex-direction: column;
+                align-items: center;
+            }
+            .win-right {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+        @media (max-width: 400px) {
+            .container {
+                padding: 0 14px;
+            }
+            .nav-logo .logo-text {
+                font-size: 16px;
+            }
+            .nav-menu a:not(.nav-cta) {
+                display: none;
+            }
+        }
+        /* ===== 淡入动画 ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s forwards;
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 粒子背景画布 -->
+    <canvas id="particle-canvas"></canvas>
+    <!-- 滚动进度条 -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- ===== 置顶导航栏 ===== -->
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo" aria-label="17. c跳转窗口在线观看首页">
+                <span class="logo-icon">
+                    <!-- 六角形+声音波纹图标 -->
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <polygon points="12,3 21,7.5 21,16.5 12,21 3,16.5 3,7.5" stroke="#fff" />
+                        <path d="M9 10.5v3M12 9v6M15 10.5v3" stroke="#fff" />
+                    </svg>
+                </span>
+                <span class="logo-text">17. c跳转窗口在线观看</span>
+            </a>
+            <div class="nav-menu">
+                <a href="#">首页</a>
+                <a href="#section-video">直播广场</a>
+                <a href="#section-news">资讯</a>
+                <a href="#section-faq">帮助</a>
+                <a href="#section-comment">留言</a>
+                <a href="#" class="nav-cta">立即开播</a>
+            </div>
+        </div>
+    </nav>
+    <main class="site-main">
+        <!-- ===== 首屏Banner ===== -->
+        <section class="banner" id="section-banner">
+            <div class="container">
+                <div class="banner-left fade-in">
+                    <span class="banner-tag">🔥 热门直播正在进行 <span class="arrow">→</span></span>
+                    <h1>点亮你的<br><span class="highlight">高光主场</span></h1>
+                    <p class="banner-desc">十余年秀场直播基因，汇集百万才艺主播。高清流畅互动体验，让你随时发现热爱、表达自我。</p>
+                    <div class="banner-tags">
+                        <span># 歌舞热聊</span>
+                        <span># 脱口秀</span>
+                        <span># 户外探险</span>
+                        <span># 游戏电竞</span>
+                    </div>
+                    <div class="banner-btns">
+                        <a href="#" class="btn-primary">▶ 进入直播间</a>
+                        <a href="#section-advantage" class="btn-secondary">了解平台</a>
+                    </div>
+                </div>
+                <div class="banner-right fade-in" style="animation-delay:0.2s;">
+                    <div class="pc-window">
+                        <div class="pc-window-titlebar">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                            <span class="window-title">17. c跳转窗口在线观看 · 直播中</span>
+                        </div>
+                        <div class="pc-window-body">
+                            <div class="win-left">
+                                <div class="app-icon">6</div>
+                                <div class="app-name">17. c跳转窗口在线观看</div>
+                                <div class="app-status">● LIVE</div>
+                            </div>
+                            <div class="win-center">
+                                <svg viewBox="0 0 120 120" aria-label="在线人数仪表盘">
+                                    <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="10" />
+                                    <circle cx="60" cy="60" r="54" fill="none" stroke="url(#grad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="280 340" stroke-dashoffset="60">
+                                        <animate attributeName="stroke-dashoffset" from="300" to="60" dur="2s" fill="freeze" />
+                                    </circle>
+                                    <defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF6A00"/><stop offset="100%" stop-color="#8B5CF6"/></linearGradient></defs>
+                                    <text x="60" y="65" text-anchor="middle" fill="#FF9A5C" font-size="20" font-weight="bold">12.6w</text>
+                                    <text x="60" y="80" text-anchor="middle" fill="#6E7480" font-size="10">人在线</text>
+                                </svg>
+                            </div>
+                            <div class="win-right">
+                                <div class="data-item"><div class="num">328</div><div class="label">今日开播</div></div>
+                                <div class="data-item"><div class="num">96.2w</div><div class="label">观众峰值</div></div>
+                                <div class="data-item"><div class="num">8,420</div><div class="label">礼物总值</div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 核心优势模块 ===== -->
+        <section class="section-padding" id="section-advantage" style="background:var(--bg-dark);">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2>为什么选择17. c跳转窗口在线观看</h2>
+                    <p>从直播技术创新到社区氛围营造，17. c跳转窗口在线观看持续为创作者与观众搭建双向奔赴的舞台</p>
+                </div>
+                <div class="advantage-grid">
+                    <div class="advantage-card fade-in">
+                        <div class="adv-icon">🎬</div>
+                        <h3>高清流畅直播</h3>
+                        <p>自研CDN分发网络与编码优化，多链路智能调度保障最强网络下也能稳定输出高画质直播流。</p>
+                    </div>
+                    <div class="advantage-card fade-in">
+                        <div class="adv-icon">🎨</div>
+                        <h3>丰富内容品类</h3>
+                        <p>歌舞、脱口秀、户外、游戏、乐器、二次元等30+内容赛道全面开花，满足多元化观看需求。</p>
+                    </div>
+                    <div class="advantage-card fade-in">
+                        <div class="adv-icon">🤖</div>
+                        <h3>AI智能推荐</h3>
+                        <p>自研算法对用户兴趣进行毫秒级建模，通过数千个行为标签实现视频流与直播间的精准匹配。</p>
+                    </div>
+                    <div class="advantage-card fade-in">
+                        <div class="adv-icon">💬</div>
+                        <h3>实时互动体验</h3>
+                        <p>弹幕、连麦、PK、抽奖、答题等互动玩法，让观众从旁观者变成内容的共同创造者。</p>
+                    </div>
+                    <div class="advantage-card fade-in">
+                        <div class="adv-icon">🎁</div>
+                        <h3>虚拟礼物体系</h3>
+                        <p>创意礼物动效与排行榜激励，形成良性打赏循环，全方位支持创作者持续高质量产出。</p>
+                    </div>
+                    <div class="advantage-card fade-in">
+                        <div class="adv-icon">📱</div>
+                        <h3>多端无缝同步</h3>
+                        <p>手机、PC、平板三端数据实时同步，观看记录、关注列表、弹幕设置一处修改实时生效。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 精选视频模块 ===== -->
+        <section class="section-padding video-section" id="section-video">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2>精选视频 · <span style="color:var(--primary-light);">正在热映</span></h2>
+                    <p>为你推荐当前最受关注的直播回放与精彩片段</p>
+                </div>
+                <div class="video-grid">
+                    <div class="video-card fade-in">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a1a2e,#16213e);">
+                            <div class="category-tag">🎭 情感电台</div>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <div class="video-duration">24:18</div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">深夜情感连麦电台：心动信号</h3>
+                            <p class="video-desc">主播舒晚深夜连麦倾听听众情感故事，现场解析爱情与成长，超暖心互动全程高能。</p>
+                            <div class="video-meta"><span>👁 128.6w</span><span>👍 3.2w</span></div>
+                            <div class="video-tags"><span class="tag-video">热门推荐</span><span class="tag">情感</span><span class="tag">连麦</span></div>
+                        </div>
+                    </div>
+                    <div class="video-card fade-in">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#0f3460,#e94560);">
+                            <div class="category-tag">🏔 户外</div>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <div class="video-duration">52:07</div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">户外大熊徒步穿越原始森林</h3>
+                            <p class="video-desc">大熊带观众走进无人之境，挑战极限徒步路线，途中偶遇野生鹿群超惊喜。</p>
+                            <div class="video-meta"><span>👁 86.3w</span><span>👍 2.1w</span></div>
+                            <div class="video-tags"><span class="tag-video">热门推荐</span><span class="tag">户外</span><span class="tag">徒步</span></div>
+                        </div>
+                    </div>
+                    <div class="video-card fade-in">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#42275a,#734b6d);">
+                            <div class="category-tag">💃 国风</div>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <div class="video-duration">08:42</div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">霜月灵国风舞《洛神赋》绝美演绎</h3>
+                            <p class="video-desc">配合古典乐舞诠释洛水之神，衣袂翩跹，一颦一笑皆是画，弹幕直呼神仙跳舞。</p>
+                            <div class="video-meta"><span>👁 210.4w</span><span>👍 5.8w</span></div>
+                            <div class="video-tags"><span class="tag-video">热门推荐</span><span class="tag">国风</span><span class="tag">舞蹈</span></div>
+                        </div>
+                    </div>
+                    <div class="video-card fade-in">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#134e4a,#115e59);">
+                            <div class="category-tag">🎮 电竞</div>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <div class="video-duration">1:32:15</div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">追梦少年王者峡谷巅峰排位赛</h3>
+                            <p class="video-desc">最强王者冲击国服榜首，极限翻盘操作让弹幕刷屏，连麦克风都激动到破音。</p>
+                            <div class="video-meta"><span>👁 95.7w</span><span>👍 1.9w</span></div>
+                            <div class="video-tags"><span class="tag">电竞</span><span class="tag">排位赛</span><span class="tag">巅峰赛</span></div>
+                        </div>
+                    </div>
+                    <div class="video-card fade-in">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#1e293b,#0f172a);">
+                            <div class="category-tag">🎤 脱口秀</div>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <div class="video-duration">35:26</div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">口才阿梁脱口秀：职场生存图鉴</h3>
+                            <p class="video-desc">爆笑吐槽职场奇葩事，段子密集无尿点，互动环节观众即兴点题也稳稳接住。</p>
+                            <div class="video-meta"><span>👁 67.2w</span><span>👍 1.5w</span></div>
+                            <div class="video-tags"><span class="tag-video">热门推荐</span><span class="tag">脱口秀</span><span class="tag">搞笑</span></div>
+                        </div>
+                    </div>
+                    <div class="video-card fade-in">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#3b0764,#701a75);">
+                            <div class="category-tag">🐱 萌宠</div>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <div class="video-duration">15:03</div>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">毛球司令部：猫咪开会实况</h3>
+                            <p class="video-desc">三只小奶猫上演“喵界无间道”，萌力全开治愈爆表，铲屎官们集体沦陷。</p>
+                            <div class="video-meta"><span>👁 143.8w</span><span>👍 4.1w</span></div>
+                            <div class="video-tags"><span class="tag">萌宠</span><span class="tag">猫咪</span><span class="tag">治愈</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 相关资讯模块 ===== -->
+        <section class="section-padding news-section" id="section-news">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2>相关资讯</h2>
+                    <p>聚焦平台最新动态，追踪直播行业前沿风向</p>
+                    <div style="width:50px;height:3px;background:var(--primary);margin:16px auto 0;border-radius:2px;"></div>
+                </div>
+                <div class="news-grid">
+                    <div class="news-card fade-in">
+                        <div class="news-date">2026-03-18</div>
+                        <h3 class="news-title">17. c跳转窗口在线观看年度盛典星光夜圆满落幕 百位主播共襄荣誉盛举</h3>
+                        <p class="news-excerpt">盛典现场颁发了年度才艺主播、人气王、最佳新人等六大类奖项，线上观看峰值突破800万人次。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </div>
+                    <div class="news-card fade-in">
+                        <div class="news-date">2026-03-05</div>
+                        <h3 class="news-title">平台全新VIP会员体系正式上线 专属特效与身份标识解锁</h3>
+                        <p class="news-excerpt">新版VIP推出三档会员等级，新增弹幕彩色特效、专属进场动画以及直播间身份标识等十余项特权。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </div>
+                    <div class="news-card fade-in">
+                        <div class="news-date">2026-02-14</div>
+                        <h3 class="news-title">17. c跳转窗口在线观看春季创作者激励计划发布 千万流量池扶持中腰部主播</h3>
+                        <p class="news-excerpt">本次计划采用“流量+现金+资源”三位一体的激励模式，重点面向才艺类与新奇特内容创作者。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </div>
+                    <div class="news-card fade-in">
+                        <div class="news-date">2026-01-30</div>
+                        <h3 class="news-title">平台AI审核算法完成升级 违规内容识别准确率提升至99.2%</h3>
+                        <p class="news-excerpt">新算法基于深度多模态模型，对直播间图像、音频、弹幕文本进行全链路实时研判。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </div>
+                    <div class="news-card fade-in">
+                        <div class="news-date">2026-01-18</div>
+                        <h3 class="news-title">17. c跳转窗口在线观看跨年狂欢节活动预告 明星主播齐贺岁红包雨下不停</h3>
+                        <p class="news-excerpt">12月31日晚8点起，平台将开启连续6小时跨年直播，整点红包雨、礼物盲盒等玩法轮番上阵。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </div>
+                    <div class="news-card fade-in">
+                        <div class="news-date">2026-01-06</div>
+                        <h3 class="news-title">主播公益助农直播专场成果显著 单日销售额突破200万</h3>
+                        <p class="news-excerpt">来自17. c跳转窗口在线观看的等爱心主播走进云南山区，通过直播带货帮助当地农户销售特色农产品。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 常见问题FAQ模块 ===== -->
+        <section class="section-padding faq-section" id="section-faq">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2>常见问题</h2>
+                    <p>你想知道的，都在这里</p>
+                </div>
+                <div class="faq-list">
+                    <!-- FAQ 1 -->
+                    <div class="faq-card active fade-in">
+                        <button class="faq-question" aria-expanded="true">
+                            <i class="fa fa-star"></i>
+                            <span>17. c跳转窗口在线观看创始人刘岩有着怎样的创业故事？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>刘岩曾是一位互联网老兵，早年任职于搜狐等公司，积累了扎实的行业资源与产品认知。</li>
+                                <li>2006年他离开大厂创办17. c跳转窗口在线观看，最初定位是视频分享网站，与YouTube同期征战在线视频赛道。</li>
+                                <li>创业早期团队自主研发P2P加速技术，用较低成本支撑起百万级用户同时在线点播的带宽需求。</li>
+                                <li>2008年刘岩力排众议推动全站向秀场直播转型，开创了“视频直播+虚拟礼物”的商业化先河。</li>
+                                <li>在他的带领下，17. c跳转窗口在线观看在多次行业洗牌中屹立不倒，最终成长为直播领域的重要角色。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="faq-card fade-in">
+                        <button class="faq-question" aria-expanded="false">
+                            <i class="fa fa-film"></i>
+                            <span>17. c跳转窗口在线观看经典品牌栏目《17. c跳转窗口在线观看好声音》背后有哪些不为人知的幕后故事？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>这档栏目借鉴了“好声音”选秀逻辑，但将其完全移植到直播场景中，主播需要实时面对弹幕评审。</li>
+                                <li>节目设置了导师抢人、车轮战、复活赛等多种赛制，每次直播都像一场在线大型演唱会。</li>
+                                <li>冠军奖励除虚拟礼物外还有平台首页推荐位，为许多草根主播提供了人生的第一次走红机会。</li>
+                                <li>节目后期走出多位转会其它平台的头部主播，堪称17. c跳转窗口在线观看早期最强“造星营”。</li>
+                                <li>不少经典翻唱片段至今仍在短视频平台广泛传播，成为一代直播观众的集体记忆。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="faq-card fade-in">
+                        <button class="faq-question" aria-expanded="false">
+                            <i class="fa fa-handshake"></i>
+                            <span>17. c跳转窗口在线观看与宋城演艺当年的“天价联姻”究竟是怎么回事？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>2015年宋城演艺以26.6亿元人民币全资收购17. c跳转窗口在线观看，创下当时直播领域最大并购纪录。</li>
+                                <li>这笔交易让资本市场第一次正视“秀场直播”的赚钱能力，加速了行业投资热潮。</li>
+                                <li>被收购后17. c跳转窗口在线观看依然独立运营，但开始尝试与宋城线下景区进行“线上直播+线下演艺”联动。</li>
+                                <li>此次并购为17. c跳转窗口在线观看提供了充裕的资本弹药，使其有底气在移动直播大战中正面迎战新对手。</li>
+                                <li>收购案后续的整合与过渡也为2018年与花椒直播的合并埋下了关键伏笔。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 4 -->
+                    <div class="faq-card fade-in">
+                        <button class="faq-question" aria-expanded="false">
+                            <i class="fa fa-street-view"></i>
+                            <span>17. c跳转窗口在线观看平台曾经孵化过哪些热门户外直播IP？它们有什么特点？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>头部户外主播“大熊”以徒步穿越原始森林系列走红，全网粉丝量累计超过500万。</li>
+                                <li>“城市夜探”节目采用单机位纪实风格，夜间穿梭街头巷尾，满足都市观众的猎奇心理。</li>
+                                <li>户外公益直播与助农带货相结合的模式，让主播在为家乡代言的同时也收获了好口碑。</li>
+                                <li>平台为户外主播提供专属流量扶持、意外保险和安全培训，保障高强度户外直播的可持续性。</li>
+                                <li>户外内容强调真实、沉浸与不确定性，与室内秀场形成鲜明差异化，留住大量忠实男性用户。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 5 -->
+                    <div class="faq-card fade-in">
+                        <button class="faq-question" aria-expanded="false">
+                            <i class="fa fa-music"></i>
+                            <span>17. c跳转窗口在线观看强势品类“国风歌舞”是如何一步步火起来的？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>17. c跳转窗口在线观看早期音乐区聚集了大量古风翻唱爱好者，站内天然具备国风内容土壤。</li>
+                                <li>运营团队敏锐捕捉趋势，推出“国风季”“汉服节”等线上专题活动，提供流量激励。</li>
+                                <li>平台与多个汉服品牌跨界联名，将线上演出延伸到线下漫展、华服日等真实场景。</li>
+                                <li>代表性主播“霜月灵”将传统舞蹈与视觉特效技术结合，单场国风舞直播热度屡创新高。</li>
+                                <li>如今国风赛道已成为17. c跳转窗口在线观看区别于花椒、YY等竞品的重要标签，形成平台独特文化名片。</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 6 -->
+                    <div class="faq-card fade-in">
+                        <button class="faq-question" aria-expanded="false">
+                            <i class="fa fa-building"></i>
+                            <span>17. c跳转窗口在线观看与花椒直播合并并组建花房集团带来了哪些行业变局？</span>
+                            <span class="faq-toggle-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>2018年6月17. c跳转窗口在线观看与花椒直播正式合并，双方用户与主播资源池打通，一跃成为行业头部玩家。</li>
+                                <li>合并后花房集团统一了技术中台与AI推荐系统，两大平台内容分发的效率显著提升。</li>
+                                <li>这一整合让公司估值大幅提升，为后续的资本运作奠定了坚实基础。</li>
+                                <li>2022年12月，花房集团成功在港交所挂牌上市，迎来里程碑时刻。</li>
+                                <li>合并过程中17. c跳转窗口在线观看品牌得到保留与延续，体现了重组方案对老用户情感的充分尊重。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 评论留言模块 ===== -->
+        <section class="section-padding comment-section" id="section-comment">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2>观众留言</h2>
+                    <p>你的每一条留言，都会被认真看见</p>
+                    <div style="width:50px;height:3px;background:var(--primary);margin:16px auto 0;border-radius:2px;"></div>
+                </div>
+                <div class="comment-wrapper">
+                    <div class="comment-form-card fade-in">
+                        <input type="text" placeholder="你的昵称" maxlength="12" aria-label="昵称">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..." aria-label="留言内容"></textarea>
+                        <button class="comment-submit" id="commentSubmitBtn">↑ 发布留言</button>
+                    </div>
+                    <div class="comment-list-card fade-in" id="commentList">
+                        <!-- JS渲染评论列表 -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== 页脚版权 ===== -->
+        <footer class="site-footer">
+            <div class="container">
+                <div class="site-logo" style="font-size:24px;font-weight:800;color:var(--text-main);letter-spacing:2px;">17. c跳转窗口在线观看</div>
+                <p style="margin-top:12px;">© 2026 17. c跳转窗口在线观看 6.cn All Rights Reserved.</p>
+                <div class="separator"></div>
+                <p>本网站所展示的内容均为合法的网络直播回放与平台资讯，未经授权禁止转载。</p>
+                <p style="font-size:13px;color:var(--text-light);margin-top:8px;">文明上网 理性互动 · 未成年人请勿打赏</p>
+            </div>
+        </footer>
+    </main>
+    <!-- ===== JSON-LD 结构化数据 ===== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [{
+            "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "17. c跳转窗口在线观看创始人刘岩有着怎样的创业故事？",
+                "acceptedAnswer": { "@type": "Answer", "text": "刘岩曾任职搜狐等公司，2006年创办17. c跳转窗口在线观看，最初做视频分享，2008年转型秀场直播，开创视频直播+虚拟礼物商业化先河，带领平台在多次行业洗牌中存活。" }
+            }, {
+                "@type": "Question",
+                "name": "17. c跳转窗口在线观看经典品牌栏目《17. c跳转窗口在线观看好声音》背后有哪些不为人知的幕后故事？",
+                "acceptedAnswer": { "@type": "Answer", "text": "该栏目将好声音选秀逻辑移植到直播场景，设置导师抢人、车轮战等赛制，冠军获奖后获得平台首页推荐，曾走出多位头部主播，是平台早期最强造星营。" }
+            }, {
+                "@type": "Question",
+                "name": "17. c跳转窗口在线观看与宋城演艺当年的天价联姻究竟是怎么回事？",
+                "acceptedAnswer": { "@type": "Answer", "text": "2015年宋城演艺以26.6亿元全资收购17. c跳转窗口在线观看，创下当时直播行业最大并购纪录，收购后17. c跳转窗口在线观看独立运营并尝试线上直播与线下演艺联动，为后续与花椒合并埋下伏笔。" }
+            }, {
+                "@type": "Question",
+                "name": "17. c跳转窗口在线观看平台曾经孵化过哪些热门户外直播IP？它们有什么特点？",
+                "acceptedAnswer": { "@type": "Answer", "text": "头部户外主播大熊以徒步穿越原始森林系列走红，全网粉丝超500万；城市夜探节目采用单机位纪实风格；户外公益直播与助农带货结合；平台为户外主播提供流量扶持与安全培训。" }
+            }, {
+                "@type": "Question",
+                "name": "17. c跳转窗口在线观看强势品类国风歌舞是如何一步步火起来的？",
+                "acceptedAnswer": { "@type": "Answer", "text": "17. c跳转窗口在线观看早期音乐区聚集古风翻唱爱好者，运营推出国风季汉服节等活动，与汉服品牌跨界联名，代表主播霜月灵将传统舞蹈与视觉特效结合，国风赛道成为平台独特文化名片。" }
+            }, {
+                "@type": "Question",
+                "name": "17. c跳转窗口在线观看与花椒直播合并并组建花房集团带来了哪些行业变局？",
+                "acceptedAnswer": { "@type": "Answer", "text": "2018年6月17. c跳转窗口在线观看与花椒直播合并，统一技术中台与AI推荐系统，估值大幅提升，2022年12月花房集团在港交所上市，合并中17. c跳转窗口在线观看品牌得以保留延续。" }
+            }]
+        }, {
+            "@type": "VideoObject",
+            "name": "17. c跳转窗口在线观看精选直播视频合集",
+            "description": "涵盖情感连麦、户外徒步、国风舞蹈、电竞排位、脱口秀、萌宠等热门直播回放内容。",
+            "thumbnailUrl": "https://image.6.cn/video-default.jpg",
+            "uploadDate": "2026-03-18",
+            "publisher": { "@type": "Organization", "name": "17. c跳转窗口在线观看" }
+        }, {
+            "@type": "Article",
+            "headline": "17. c跳转窗口在线观看平台近期动态与资讯",
+            "description": "17. c跳转窗口在线观看年度盛典、VIP会员体系、创作者激励计划、AI审核升级、跨年活动及公益助农直播等最新资讯。",
+            "datePublished": "2026-03-18",
+            "author": { "@type": "Organization", "name": "17. c跳转窗口在线观看官方" }
+        }]
+    }
+    </script>
+    <!-- ===== 自定义JavaScript ===== -->
+    <script>
+        (function() {
+            // ---------- 粒子背景 ----------
+            var canvas = document.getElementById('particle-canvas');
+            var ctx = canvas.getContext('2d');
+            var particles = [];
+            var W, H;
+            function resize() {
+                W = canvas.width = window.innerWidth;
+                H = canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+            var particleCount = Math.min(70, Math.floor(window.innerWidth / 18));
+            for (var i = 0; i < particleCount; i++) {
+                particles.push({
+                    x: Math.random() * W,
+                    y: Math.random() * H,
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: (Math.random() - 0.5) * 0.4,
+                    r: Math.random() * 2 + 0.5,
+                    o: Math.random() * 0.5 + 0.2
+                });
+            }
+            function drawParticles() {
+                ctx.clearRect(0, 0, W, H);
+                for (var i = 0; i < particles.length; i++) {
+                    var p = particles[i];
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > W) p.vx *= -1;
+                    if (p.y < 0 || p.y > H) p.vy *= -1;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(255, 106, 0, ' + p.o + ')';
+                    ctx.fill();
+                }
+                // 连线
+                for (var i = 0; i < particles.length; i++) {
+                    for (var j = i + 1; j < particles.length; j++) {
+                        var dx = particles[i].x - particles[j].x;
+                        var dy = particles[i].y - particles[j].y;
+                        var dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < 120) {
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = 'rgba(139, 92, 246, ' + (0.15 * (1 - dist / 120)) + ')';
+                            ctx.lineWidth = 0.6;
+                            ctx.stroke();
+                        }
+                    }
+                }
+                requestAnimationFrame(drawParticles);
+            }
+            drawParticles();
+            // ---------- 滚动进度条 ----------
+            var progressBar = document.getElementById('scrollProgress');
+            function updateProgress() {
+                var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                var progress = (scrollTop / docHeight) * 100;
+                progressBar.style.width = progress + '%';
+            }
+            window.addEventListener('scroll', updateProgress);
+            updateProgress();
+            // ---------- FAQ 手风琴 ----------
+            var faqCards = document.querySelectorAll('.faq-card');
+            faqCards.forEach(function(card) {
+                var btn = card.querySelector('.faq-question');
+                btn.addEventListener('click', function() {
+                    var isActive = card.classList.contains('active');
+                    // 全部折叠
+                    faqCards.forEach(function(c) {
+                        c.classList.remove('active');
+                        c.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                    });
+                    // 如果之前不是激活状态则展开
+                    if (!isActive) {
+                        card.classList.add('active');
+                        card.querySelector('.faq-question').setAttribute('aria-expanded', 'true');
+                    }
+                });
+            });
+            // ---------- 评论数据 ----------
+            var commentsData = [
+                ["追风少年", "2026-03-18 21:35", "热议", "17. c跳转窗口在线观看的画质越来越清晰了，主播皮肤质感都能看清，好评！", 233, 12],
+                ["奶茶三分甜", "2026-03-18 19:12", "热门", "每天在17. c跳转窗口在线观看追主播唱歌已经成了习惯，声音太治愈了～", 156, 5],
+                ["阿黎不是阿离", "2026-03-18 15:02", "观点", "最近AI推荐越来越懂我了，总能刷到我喜欢的户外类型", 89, 3],
+                ["一只小透明", "2026-03-18 11:47", "理性", "希望平台能增加更多歌舞类的专属礼物，现有有点少", 67, 8],
+                ["老猫爱钓鱼", "2026-03-18 09:26", "精彩", "昨天看大熊徒步直播看到半夜，原始森林太震撼了", 204, 15],
+                ["苏苏的奇妙夜", "2026-03-17 22:18", "催更", "霜月灵的国风舞永远看不够！求加更多场次！", 320, 19],
+                ["电竞小钢炮", "2026-03-17 18:33", "讨论", "追梦少年那波极限反杀能吹一年，直播间弹幕直接爆炸", 178, 9],
+                ["九月的风", "2026-03-17 14:20", "好评", "17. c跳转窗口在线观看的老用户了，从电脑时代看到手机时代，希望越来越好", 96, 4],
+                ["偷得浮生", "2026-03-17 10:41", "热议", "脱口秀那个主播太有梗了吧！职场那段笑到肚子痛", 145, 7],
+                ["蜜桃乌龙茶", "2026-03-17 08:16", "热门", "深夜电台连麦的故事每次都让我泪目，有共鸣", 88, 2],
+                ["恰同学少年", "2026-03-16 20:55", "观点", "公会模式能不能更透明一点？想了解主播分成规则", 54, 6],
+                ["干饭魂", "2026-03-16 16:37", "好评", "画质确实比同类型平台高一档，必须支持一下", 72, 0],
+                ["梨涡浅浅", "2026-03-16 12:24", "理性", "建议增加更多互动小游戏，直播间的玩法有点老了", 43, 4],
+                ["键盘侠客", "2026-03-16 09:08", "话题", "17. c跳转窗口在线观看和花房合并之后确实资源变多了，主播整体素质也高了", 110, 11],
+                ["晨曦微露", "2026-03-15 23:19", "催更", "期待今年的年度盛典早日上线，想看主播们的红毯造型", 159, 8],
+                ["江湖老油条", "2026-03-15 19:44", "精彩", "昨天在萌宠直播间看了两小时猫，什么都没干，太治愈了", 88, 3],
+                ["夏目和猫", "2026-03-15 15:02", "热议", "户外主播注意安全啊！深山无人区还是有点危险", 134, 10],
+                ["故人叹", "2026-03-15 10:38", "好评", "用了七年17. c跳转窗口在线观看，它陪我度过了无数个失眠夜晚", 210, 14],
+                ["不会取名字", "2026-03-14 22:21", "理性", "弹幕系统建议优化，有些人刷屏太严重了", 36, 1],
+                ["追剧小达人", "2026-03-14 18:15", "精彩", "想看主播们PK的合集视频！求官方剪辑！", 64, 5],
+                ["风陵渡口", "2026-03-14 13:56", "观点", "把直播和短视频结合后，内容确实更有意思了", 92, 4],
+                ["北落师门", "2026-03-13 21:07", "讨论", "有没有人看昨晚的国风专场？霜月灵那支舞太绝了", 176, 9],
+                ["一颗汤圆", "2026-03-13 16:29", "好评", "手机端和电脑端同步做得真好，公司摸鱼回家接着看", 85, 2],
+                ["清风徐来", "2026-03-13 09:11", "热门", "公益助农那场直播我买了三箱橙子，还挺好吃的", 66, 7],
+                ["云端漫步", "2026-03-12 23:45", "理性", "希望粉丝团等级功能快点上线，想给喜欢的主播更多支持", 78, 3],
+                ["大智若愚", "2026-03-12 18:03", "精彩", "主播们越来越专业了，感觉很多都可以去参加正经综艺", 123, 6],
+                ["十七岁的雨季", "2026-03-12 14:12", "热议", "新人主播求推荐！想看看新面孔的才艺表演", 58, 2],
+                ["星河滚烫", "2026-03-12 09:37", "好评", "审核变严格之后评论区的风气确实好了很多，点赞", 91, 5],
+                ["南巷旧人", "2026-03-11 22:49", "讨论", "看脱口秀直播学会了几句怼人金句，现在上班用得上", 77, 4],
+                ["浮生未歇", "2026-03-11 17:20", "催更", "好想看17. c跳转窗口在线观看好声音下一季！前几季名场面反复刷了好几遍", 145, 8],
+                ["故里人间", "2026-03-11 11:56", "精选", "平台的活动越来越有新意了，上次的汉服节真的用心", 68, 1],
+                ["黑猫警长", "2026-03-10 21:18", "热门", "游戏区主播的质量很高，技术全且不嘴臭，很难得", 84, 4],
+                ["鹿鸣呦呦", "2026-03-10 16:43", "观点", "希望多开放一些与主播连麦的机会，互动感会更真实", 53, 6],
+                ["梦里花落", "2026-03-10 09:20", "好评", "客服响应速度很快，上次充值问题五分钟就解决了", 42, 2],
+                ["一蓑烟雨", "2026-03-09 23:08", "热议", "弹幕抽奖为什么总是抽不到我？但我还是爱看哈哈", 128, 7],
+                ["知几者", "2026-03-09 18:56", "理性", "建议增加多语言字幕，方便海外华人用户使用", 39, 0],
+                ["小熊软糖", "2026-03-09 12:44", "精彩", "萌宠直播间真的上头，三只猫各有性格，剪视频的也太有才了", 112, 5],
+                ["长安月下", "2026-03-08 21:36", "好评", "从大学看到工作，17. c跳转窗口在线观看承载了我整个青春的回忆", 265, 20],
+                ["云深不知处", "2026-03-08 15:03", "讨论", "榜单上的主播换得好快，感觉竞争挺激烈的", 71, 4],
+                ["春风十里", "2026-03-08 10:27", "催更", "年度盛典的舞台能不能在线下开放观众席？想现场看", 87, 6],
+                ["铁锅炖大鹅", "2026-03-07 22:15", "热议", "户外徒步那期节目里的风景太治愈了，想跟着出走一次", 93, 2],
+                ["半夏微凉", "2026-03-07 16:31", "观点", "直播打赏量力而行就好，主播们也不容易，理性支持", 56, 8],
+                ["孤舟蓑笠翁", "2026-03-07 09:45", "好评", "用电视端投屏看直播太爽了，大屏观看体验满分", 104, 3],
+                ["且听风吟", "2026-03-06 23:52", "精彩", "深夜电台里那个考研的故事直接听哭了，主持很温暖", 143, 9],
+                ["此间少年", "2026-03-06 18:22", "讨论", "感觉平台越来越注重内容质量了，支持正向循环", 88, 2],
+                ["梦里不知身是客", "2026-03-06 12:09", "热门", "新主播扶持计划真不错，刚开播几天就收到流量卡", 76, 5],
+                ["醉卧沙场", "2026-03-05 20:34", "理性", "希望对不友善评论的处罚力度再大一些，维护社区氛围", 64, 4],
+                ["晚风轻拂", "2026-03-05 14:18", "好评", "主播们的才艺水平比许多综艺选手都要高，有真本事", 99, 7],
+                ["大梦一场", "2026-03-04 23:26", "热议", "最爱上麦互动环节，比单纯刷礼物有意思多了", 82, 3],
+                ["风吹麦浪", "2026-03-04 17:08", "讨论", "希望17. c跳转窗口在线观看能开发更多AI玩法，比如虚拟人直播蛮感兴趣的", 117, 10],
+                ["人间清醒", "2026-03-04 08:41", "精彩", "每次心情不好就来17. c跳转窗口在线观看看看正能量主播，心情立刻好转", 68, 1]
+            ];
+            // ---------- 渲染评论 ----------
+            var listEl = document.getElementById('commentList');
+            function avatarLetter(nick) {
+                return nick.charAt(0).toUpperCase();
+            }
+            function renderComments() {
+                var html = '';
+                commentsData.forEach(function(item) {
+                    html += '<div class="comment-item">' +
+                        '<div class="comment-header">' +
+                        '<div class="comment-avatar">' + avatarLetter(item[0]) + '</div>' +
+                        '<span class="comment-user">' + item[0] + '</span>' +
+                        '<span class="comment-time">' + item[1] + '</span>' +
+                        '</div>' +
+                        '<div class="comment-tag">🏷 ' + item[2] + '</div>' +
+                        '<div class="comment-text">' + item[3] + '</div>' +
+                        '<div class="comment-actions">' +
+                        '<span>↩ 回复</span>' +
+                        '<span>❤ ' + item[4] + '</span>' +
+                        '<span>💬 ' + item[5] + '</span>' +
+                        '</div>' +
+                        '</div>';
+                });
+                html += '<div class="load-more-tip"><span class="arrow-down">▼</span> 向下滑动查看更多留言 <span class="arrow-down">▼</span></div>';
+                listEl.innerHTML = html;
+            }
+            renderComments();
+            // ---------- 发布留言交互 ----------
+            var submitBtn = document.getElementById('commentSubmitBtn');
+            var nameInput = document.querySelector('.comment-form-card input');
+            var contentTextarea = document.querySelector('.comment-form-card textarea');
+            submitBtn.addEventListener('click', function() {
+                var name = nameInput.value.trim();
+                var content = contentTextarea.value.trim();
+                if (!name) { name = '匿名观众'; }
+                if (!content) { alert('请先写下你想说的话哦'); return; }
+                var now = new Date();
+                var fmt = now.getFullYear() + '-' +
+                    String(now.getMonth() + 1).padStart(2, '0') + '-' +
+                    String(now.getDate()).padStart(2, '0') + ' ' +
+                    String(now.getHours()).padStart(2, '0') + ':' +
+                    String(now.getMinutes()).padStart(2, '0');
+                var newComment = [name, fmt, '最新', content, 0, 0];
+                commentsData.unshift(newComment);
+                renderComments();
+                nameInput.value = '';
+                contentTextarea.value = '';
+                alert('留言发布成功！');
+            });
+        })();
+    </script>
+</body>
+</html>
